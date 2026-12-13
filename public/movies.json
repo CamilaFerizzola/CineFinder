@@ -1,0 +1,45 @@
+
+[
+  {
+    "id": 1,
+    "titulo": "Inception",
+    "genero": "Ciencia ficción",
+    "anio": 2010,
+    "imagen": "https://image.tmdb.org/t/p/w500/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg"
+  },
+  {
+    "id": 2,
+    "titulo": "Interestelar",
+    "genero": "Ciencia ficción",
+    "anio": 2014,
+    "imagen": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+  },
+  {
+    "id": 3,
+    "titulo": "Titanic",
+    "genero": "Romance",
+    "anio": 1997,
+    "imagen": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg"
+  },
+  {
+    "id": 4,
+    "titulo": "El conjuro",
+    "genero": "Terror",
+    "anio": 2013,
+    "imagen": "https://image.tmdb.org/t/p/w500/wVYREutTvI2tmxr6ujrHT704wGF.jpg"
+  },
+  {
+    "id": 5,
+    "titulo": "Joker",
+    "genero": "Drama",
+    "anio": 2019,
+    "imagen": "https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg"
+  },
+  {
+    "id": 6,
+    "titulo": "Avatar",
+    "genero": "Ciencia ficción",
+    "anio": 2009,
+    "imagen": "https://image.tmdb.org/t/p/w500/kyeqWdyUXW608qlYkRqosgbbJyK.jpg"
+  }
+]
